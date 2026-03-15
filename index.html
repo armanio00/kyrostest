@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyros barber studio</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="file.css">
+</head>
+<body>
+    <!-- Top bar (telefono e breve orari) -->
+    <div class="topbar">
+        <div class="topbar-inner">
+            <div class="top-left">PRENOTA: <a href="tel:+393917227576">+39 391-722-7576</a></div>
+            <div class="top-center"><img src="favicon.png" alt="logo" class="top-logo"></div>
+            <div class="top-right">Orari: Lun-Ven 08:30-19:00 | Sab 08:30-19:00 | Dom 08:30-12:30</div>
+        </div>
+    </div>
+
+    <!-- bottone hamburger (mobile) -->
+    <button id="menu-btn" class="menu-btn" aria-label="Apri menu">☰</button>
+
+    <!-- menù di navigazione a sinistra (mobile) -->
+    <nav id="sidebar" class="sidebar">
+        <a href="index.html">Home</a>
+        <a href="contatti.html">Contatti</a>
+        <a href="location.html">Location</a>
+    </nav>
+
+    <!-- header con logo-->
+    <header id="header">
+        <div class="header-inner">
+            <img src="kyros.jpeg" alt="Kyros barber studio" class="main-logo">
+        </div>
+    </header>
+
+    <!-- HERO / CTA -->
+    <section class="hero">
+        <div class="hero-inner">
+            <h1>Kyros Barber Studio</h1>
+            <p>Barba, capelli e stile</p>
+            <a href="contatti.html" class="contact-btn">Prenota ora</a>
+        </div>
+    </section>
+
+    <!-- Hero gallery: large automatic slider (no title) -->
+    <section class="hero-gallery">
+        <div class="hero-slider">
+            <div class="slide">
+                <img src="taglio%201.jpeg" alt="Taglio classico">
+            </div>
+            <div class="slide">
+                <img src="taglio%202.jpeg" alt="Taglio moderno">
+            </div>
+            <div class="slide">
+                <img src="taglio%203.jpeg" alt="Rifinitura barba">
+            </div>
+        </div>
+    </section>
+
+    <!-- Orari dettagliati -->
+    <section class="hours">
+        <h2 class="section-title">Orari</h2>
+        <div class="hours-grid">
+            <div class="day"><strong>Lunedì</strong><span>08:30 - 19:00</span></div>
+            <div class="day"><strong>Martedì</strong><span>08:30 - 19:00</span></div>
+            <div class="day"><strong>Mercoledì</strong><span>08:30 - 19:00</span></div>
+            <div class="day"><strong>Giovedì</strong><span>08:30 - 19:00</span></div>
+            <div class="day"><strong>Venerdì</strong><span>08:30 - 19:00</span></div>
+            <div class="day"><strong>Sabato</strong><span>08:30 - 19:00</span></div>
+            <div class="day"><strong>Domenica</strong><span>08:30 - 12:30</span></div>
+        </div>
+    </section>
+
+    <!-- sezione chi siamo -->
+    <h2 class="about-title">CHI SIAMO</h2>
+    <p>Siamo un team di professionisti dedicati alla cura del tuo look. Con anni di esperienza, ci impegniamo a offrire i migliori servizi di barba e capelli.</p>
+
+    <script src="interactive.js" defer></script>
+
+</body>
+</html>

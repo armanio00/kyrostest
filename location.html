@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyros barber studio — Location</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="file.css">
+</head>
+<body>
+    <!-- bottone hamburger (mobile) -->
+    <button id="menu-btn" class="menu-btn" aria-label="Apri menu">&#9776;</button>
+
+    <!-- menù di navigazione a sinistra -->
+    <nav id="sidebar" class="sidebar">
+        <a href="index.html">Home</a>
+        <a href="contatti.html">Contatti</a>
+        <a href="location.html">Location</a>
+    </nav>
+
+    <!-- header con logo e nav orizzontale -->
+    <header id="header">
+        <div class="header-inner">
+            <img src="kyros.jpeg" alt="Kyros barber studio" class="main-logo">
+            
+        </div>
+    </header>
+
+    <main>
+        <h2 class="about-title">DOVE SIAMO</h2>
+
+        <!-- mini mappa centrata (esempio temporaneo) -->
+        <div class="mini-map" id="mini-map">
+            <iframe
+                src="https://www.google.com/maps?q=via%20domenico%20Badalin%204&z=16&output=embed"
+                width="600"
+                height="400"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"></iframe>
+            <p>Indirizzo di esempio: via Domenico Badalin 4</p>
+        </div>
+    </main>
+
+    <script src="interactive.js" defer></script>
+</body>
+</html>
